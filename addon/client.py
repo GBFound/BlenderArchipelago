@@ -131,7 +131,7 @@ def send_deathlink(do: str):
 
 def _receive_deathlink(cause: str):
     deathlink.undo()
-    deathlink.enqueue_popup(cause)
+    popup.enqueue_popup(cause)
 
 
 async def _connect(host: str, port: str, slot_name: str, password: str, secure: bool = False):
